@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapGrade - Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="navbar" id="navbar">
+            <div class="nav-content">
+                <div class="brand">
+                    <span class="brand-icon">⚡</span>
+                    <span class="brand-text">SnapGrade</span>
+                </div>
+                <div class="user-menu">
+                    <button id="theme-toggle" class="theme-toggle" title="Toggle Dark/Light Mode">🌙</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Auth Section -->
+            <section id="auth-section" class="section auth-section visible">
+                <div class="auth-container">
+                    <div class="auth-card">
+                        <h1 class="auth-title">Welcome to SnapGrade</h1>
+                        <p class="auth-subtitle">Peer code reviews made simple and collaborative</p>
+                        
+                        <div class="auth-tabs">
+                            <button class="tab-btn active" data-tab="login">Login</button>
+                            <button class="tab-btn" data-tab="register">Register</button>
+                        </div>
+
+                        <!-- Login Form -->
+                        <form id="login-form" class="auth-form active">
+                            <div class="form-group">
+                                <label for="login-username">Username <span class="required">*</span></label>
+                                <input type="text" id="login-username" placeholder="Enter your username" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="login-password">Password <span class="required">*</span></label>
+                                <input type="password" id="login-password" placeholder="Enter your password" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+                        </form>
+
+                        <!-- Register Form -->
+                        <form id="register-form" class="auth-form">
+                            <div class="form-group">
+                                <label for="register-username">Username <span class="required">*</span></label>
+                                <input type="text" id="register-username" placeholder="Choose a username" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-password">Password <span class="required">*</span></label>
+                                <input type="password" id="register-password" placeholder="Min 8 chars, 1 number, 1 capital letter" required>
+                                <small class="password-hint">Must contain: At least 8 characters, one number, one capital letter, no special characters</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-fullname">Full Name <span class="required">*</span></label>
+                                <input type="text" id="register-fullname" placeholder="e.g., Rajesh Kumar" pattern="[a-zA-Z\s]+" title="Name can only contain letters and spaces" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-email">Email Address <span class="required">*</span></label>
+                                <input type="email" id="register-email" placeholder="e.g., name@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-age">Age <span class="required">*</span></label>
+                                <input type="number" id="register-age" placeholder="Enter your age" min="10" max="100" inputmode="numeric" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-phone">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="register-phone" placeholder="10-digit number (e.g., 9876543210)" pattern="[0-9]{10}" inputmode="numeric" title="Phone must be 10 digits" maxlength="10" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-state">State <span class="required">*</span></label>
+                                <select id="register-state" required>
+                                    <option value="">Select State</option>
+                                    <option value="maharashtra">Maharashtra</option>
+                                    <option value="delhi">Delhi</option>
+                                    <option value="karnataka">Karnataka</option>
+                                    <option value="tamil_nadu">Tamil Nadu</option>
+                                    <option value="telangana">Telangana</option>
+                                    <option value="uttar_pradesh">Uttar Pradesh</option>
+                                    <option value="bihar">Bihar</option>
+                                    <option value="rajasthan">Rajasthan</option>
+                                    <option value="west_bengal">West Bengal</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-city">City <span class="required">*</span></label>
+                                <input type="text" placeholder="e.g., Mumbai, Bangalore" id="register-city" pattern="[a-zA-Z\s]+" title="City can only contain letters and spaces" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-stream">Stream/Course <span class="required">*</span></label>
+                                <select id="register-stream" required>
+                                    <option value="">Select Stream</option>
+                                    <option value="cse">Computer Science</option>
+                                    <option value="ece">Electronics & Communication</option>
+                                    <option value="mechanical">Mechanical Engineering</option>
+                                    <option value="civil">Civil Engineering</option>
+                                    <option value="it">Information Technology</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+                        </form>
+                    </div>
+                    
+                    <div class="auth-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">📝</span>
+                            <h3>Submit Code</h3>
+                            <p>Share your code snippets with the community</p>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">👥</span>
+                            <h3>Get Reviews</h3>
+                            <p>Receive constructive feedback from peers</p>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">⭐</span>
+                            <h3>Rate Quality</h3>
+                            <p>Evaluate code on correctness, readability, efficiency</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
